@@ -15,7 +15,7 @@ Network Engineer from Pakistan working in Windows & Linux administration and IT 
 
 ## Featured project
 
-### [ShellHunt-Pro](https://github.com/khattaksadam77-arch/ShellHunt-Pro)
+### [ShellHunt-Pro](https://github.com/zohaibanwar77/ShellHunt-Pro)
 
 A defensive PHP web-shell detection and static security analysis tool for scanning web roots and triaging suspicious files.
 
@@ -25,12 +25,12 @@ A defensive PHP web-shell detection and static security analysis tool for scanni
 - CI-friendly exit codes for automation pipelines
 - Windows installer for straightforward deployment
 
-**Links:** [Repository](https://github.com/khattaksadam77-arch/ShellHunt-Pro) · [Releases](https://github.com/khattaksadam77-arch/ShellHunt-Pro/releases) · [Roadmap project](https://github.com/users/khattaksadam77-arch/projects/2)
+**Links:** [Repository](https://github.com/zohaibanwar77/ShellHunt-Pro) · [Releases](https://github.com/zohaibanwar77/ShellHunt-Pro/releases) · [Roadmap project](https://github.com/users/zohaibanwar77/projects/2)
 
 ## What I'm working on
 
 - CEH lab modules: footprinting, scanning, and vulnerability analysis
-- ShellHunt-Pro [v3.3.0 is released](https://github.com/khattaksadam77-arch/ShellHunt-Pro/releases/tag/v3.3.0) with Windows installer
+- ShellHunt-Pro [v3.3.0 is released](https://github.com/zohaibanwar77/ShellHunt-Pro/releases/tag/v3.3.0) with Windows installer
 - Broader detection rule coverage
 
 ## Tech stack
@@ -48,5 +48,5 @@ A defensive PHP web-shell detection and static security analysis tool for scanni
 
 ## Contact
 
-- GitHub: [@khattaksadam77-arch](https://github.com/khattaksadam77-arch)
-- Issues and discussions on [ShellHunt-Pro](https://github.com/khattaksadam77-arch/ShellHunt-Pro) are welcome — bug reports, detection ideas, and feedback all help improve the tool.
+- GitHub: [@zohaibanwar77](https://github.com/zohaibanwar77)
+- Issues and discussions on [ShellHunt-Pro](https://github.com/zohaibanwar77/ShellHunt-Pro) are welcome — bug reports, detection ideas, and feedback all help improve the tool.
