@@ -1,10 +1,17 @@
 # Hi, I'm Zohaib Anwar
 
-Cybersecurity learner and defensive security tool builder from Pakistan, focused on CEH labs and practical blue-team tooling.
+Network Engineer from Pakistan working in Windows & Linux administration and IT support, focused on cybersecurity and building defensive security tools.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![PySide6](https://img.shields.io/badge/PySide6-41CD52?style=flat&logo=qt&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+
+## About me
+
+- **Network Engineering**
+- **Windows Server & Linux Administration**
+- **IT Support & Troubleshooting**
+- **Cybersecurity (CEH labs)** — focused on defensive security tooling
 
 ## Featured project
 
@@ -28,9 +35,9 @@ A defensive PHP web-shell detection and static security analysis tool for scanni
 
 ## Tech stack
 
+- **Networking & systems:** Networking, Windows Server, Linux, Kali Linux
 - **Languages & frameworks:** Python, PySide6
 - **Automation & packaging:** GitHub Actions, Inno Setup
-- **Platforms:** Kali Linux, Windows Server
 
 ## Focus areas
 
