@@ -23,7 +23,7 @@ A defensive PHP web-shell detection and static security analysis tool for scanni
 ## What I'm working on
 
 - CEH lab modules: footprinting, scanning, and vulnerability analysis
-- ShellHunt-Pro v3.3.0
+- ShellHunt-Pro [v3.3.0 is released](https://github.com/khattaksadam77-arch/ShellHunt-Pro/releases/tag/v3.3.0) with Windows installer
 - Broader detection rule coverage
 
 ## Tech stack
