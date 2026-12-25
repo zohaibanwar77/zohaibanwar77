@@ -24,3 +24,4 @@ In cybersecurity, I bring hands-on expertise in threat detection, vulnerability 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-zohaibanwar77-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zohaibanwar77/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-zohaibanwar77.github.io-E11D48?style=for-the-badge&logo=googlechrome&logoColor=white)](https://zohaibanwar77.github.io/)
+[![Telegram Channel](https://img.shields.io/badge/Telegram-Ethical_Hacking_%26_Networking_Hub-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ethicalhackingnetworkinghub)
