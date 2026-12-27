@@ -7,6 +7,7 @@ I am an experienced **Networking and Cybersecurity Expert** with a strong backgr
 In cybersecurity, I bring hands-on expertise in threat detection, vulnerability assessment, SIEM tools, incident response, malware analysis, and implementing layered security controls to protect against evolving cyber threats.
 
 - 🔭 Creator of **[ShellHunt-Pro](https://github.com/zohaibanwar77/ShellHunt-Pro)** — free open-source web-shell scanner for Windows & CLI
+- 🎵 TikTok: **[HackNet Hub (@hacknet.hub)](https://www.tiktok.com/@hacknet.hub)** — daily networking & ethical hacking videos
 - 🌐 Portfolio: **https://zohaibanwar77.github.io/**
 - 🛡️ Focus: defensive security tools, Windows & Linux administration, IT support
 - 🎓 IT Diploma (BTE Peshawar, 2023) · Advanced Diploma in Cyber Security (2024)
@@ -25,3 +26,5 @@ In cybersecurity, I bring hands-on expertise in threat detection, vulnerability 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-zohaibanwar77-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zohaibanwar77/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-zohaibanwar77.github.io-E11D48?style=for-the-badge&logo=googlechrome&logoColor=white)](https://zohaibanwar77.github.io/)
 [![Telegram Channel](https://img.shields.io/badge/Telegram-Ethical_Hacking_%26_Networking_Hub-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ethicalhackingnetworkinghub)
+
+[![TikTok](https://img.shields.io/badge/TikTok-HackNet_Hub-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@hacknet.hub)
